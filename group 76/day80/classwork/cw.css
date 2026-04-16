@@ -1,0 +1,37 @@
+/* 1) */
+.b1{
+padding: 40px 100px;
+}
+.b2{
+padding: 64px;
+}
+.b3{
+padding: 50px 20px 15px 70px;
+}
+.b4{
+padding-top: 45px;
+}
+
+/* 2) */
+.bu1{
+    border-top: 5px  red;
+    border-right: 5px green;
+    border-bottom: 5px yellow;
+    border-left: 5px blue;
+    padding: 15px;
+}
+
+/* 3) */
+.butn1{
+    margin: 80px 20px;
+
+}
+.butn2{
+    margin: 40px;
+}
+.butn3{
+    margin: 10px 60px 35px 80px;
+}
+.butn4{
+    margin-bottom: 45px;
+} 

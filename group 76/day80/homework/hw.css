@@ -1,0 +1,45 @@
+/* 1) */
+.p1{
+margin-top: 20px;
+}
+.p2{
+margin-left: 10px;
+}
+.p3{
+margin-right: 15px;
+}
+.p4{
+margin-bottom: 5px;
+}
+/* 2) */
+.div{
+    border: 2px black;
+    color: red;
+    background-color: blue;
+    width: 300px;
+    height: 300px;
+    padding: 100px;
+}
+/* 3) */
+
+/* 4) */
+
+/* 5) */
+
+/* 6) */
+input{
+    border: 10px solid green   ;
+}
+/* 7) */
+
+/* 8) */
+p,button,h1{
+    margin: 148px;
+}
+button{
+    padding: 60px 40px;
+    border-top: 5px red;
+    border-right: 5px blue;
+    border-bottom: 5px green;
+    border-left: 5px yellow;
+}

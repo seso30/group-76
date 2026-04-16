@@ -1,0 +1,49 @@
+#div1{
+   color: #000;
+   background-color: aliceblue;
+   border-radius: 15px;
+   padding:  30px;
+   text-align: center;
+}
+
+#div2{
+    color: blueviolet;
+}
+
+
+
+
+#id1{
+    color: blue;
+}
+#id2{
+    color: coral;
+}
+#id3{
+    color: crimson;
+}
+#id4{
+    color: cyan;
+}
+#id5{
+    color: darkred;
+}
+
+#button1{
+    width: 60px;
+    height: 30px;
+background-color: lightpink;
+color: bisque;
+}
+#button2{
+    width: 50px;
+    height: 25px;
+background-color: pink;
+color: white;
+}
+#button3{
+    width: 40px;
+    height: 20px;
+background-color: violet;
+color: azure;
+}

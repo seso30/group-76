@@ -1,0 +1,151 @@
+
+/* 1) */
+
+.first{
+color: blue;
+font-size: 25px;
+background-color: red;
+border: 4px solid green;
+}
+.second{
+    color: green;
+    font-size: 45px;
+    background-color: yellow;
+    border: 7px solid purple;
+    text-align: center;
+}
+.third{
+    color: orange;
+    font-size: 14px;
+    background-color: blue;
+    border: 2px solid pink;
+}
+
+/* 2) */
+
+#div1 h2, h3, h4{
+    background-color: lightblue;
+    border: 3px solid black;
+}
+#div1{
+    color: red;
+    font-size: 30px;
+}
+
+/* 3) */
+#h1{
+    color: red;
+    font-size: 40px;
+}
+#h2{
+color: blue;
+background-color: yellow;
+}
+#h3{
+border: 3px solid green;
+}
+#h4{
+text-align: center;
+}
+#h5{
+background-color: pink;
+}
+#h6{
+font-size: 10px;
+}
+
+/* 4) */
+
+.he1{
+color: pink;
+font-size: 30px;
+background-color: coral;
+border: 7px solid purple;
+border-radius: 15px;
+}
+
+#p1{color: cyan;}
+#p2{color: coral;}
+#p3{ color: brown;}
+#p4{ color: violet}
+#p5{ color: blue;}
+#p5{ color: darkorchid;}
+#p6{ color: khaki;}
+#p7{ color: darkblue;}
+#p8{ color:palevioletred}
+#p9{ color: indianred;}
+#p10{ color: ivory;}
+
+/* 5) */
+
+#id1{
+    background-color: lightblue;
+    border: 3px solid black;
+}
+#id2{
+    background-color: lightgreen;
+    border: 3px solid black;
+}
+
+/* 6) */
+
+#divD{
+    text-align: center;
+}
+
+.P{
+color: pink;
+font-size: 30px;
+background-color: blue;
+border: 4px solid green;
+}
+
+#divD,button{
+font-size: 20px;
+background-color: orange;
+}
+
+/* 7) */
+
+--
+
+/* 8) */
+
+.classp{
+    color: white;
+    background-color: black;
+}
+
+#I1{
+color: brown;
+}
+#I2{
+color: chocolate;
+}
+#I3{
+color: coral;
+}
+#I4{
+color: crimson;
+}
+#I5{
+color: darkgoldenrod;
+}
+
+#divdiv button{
+
+    
+
+}
+
+/* 9) */
+
+.hobby{
+color: cornflowerblue;
+}
+#hobby1{
+    color: brown;
+}
+#hobby2{
+    color: coral;
+}

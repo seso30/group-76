@@ -1,0 +1,29 @@
+
+#name1 {
+color: blue;
+}
+#name2 {
+    color: pink;
+}
+#name3{
+    color: black;
+}
+#name4{
+    color: brown;
+}
+#name5{
+    color: green;
+}
+
+
+#div1 #i{
+    color: aqua;
+}
+
+#div2 #i{
+    color: aquamarine;
+}
+
+#div3 #i{
+    color: purple;
+}

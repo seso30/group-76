@@ -1,0 +1,101 @@
+/* 1) */
+.hobbies{
+list-style-type: inside;
+border: 2px solid black;
+color: darkblue;
+background-color: lightgray;
+font-size: 18px;
+font-weight: bold;
+}
+/* 2) */
+.products{
+    list-style-image: url();
+    font-family: Arial;
+    color: green;
+    background-color: lightyellow;
+    border: 2px solid black;
+    font-weight: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+/* 3) */
+.class1{
+list-style-type: square;
+color: red;
+background-color: lightblue;
+border: 2px solid black;
+font-size: 18px;
+font-weight: bold;
+}
+.class2{
+list-style-type: upper-roman;
+color: purple;
+background-color: lightpink;
+border: 2px solid black;
+font-size: 18px;
+font-weight: bold;
+}
+/* 4) */
+
+
+
+/* 5) */
+.history{
+    list-style-image: url();
+    font-family: georgia;
+    font-weight: bold;
+    font-size: 18px;
+    color: brown;
+    background-color: beige;
+    text-align: right;
+}
+.subjects{
+    list-style-type: decimal;
+    color: blue;
+    background-color: lightgray;
+    border: 2px solid black;
+    text-align: center;
+}
+.subjects ul{
+    list-style-type: circle;
+    color: darkgreen;
+    background-color: white;
+    border: 1px solid black;
+}
+/* 7) */
+
+
+
+/* 8) */
+.cities{
+    list-style-image: url();
+    text-align: center;
+}
+.cities li{
+    color: coral;
+    background-color: cornflowerblue;
+    text-decoration: underline;
+}
+.cities li:hover{
+color: white;
+}
+
+/* 9) */
+
+
+
+/* 10) */
+.travel{
+    list-style: georgian inside;
+    font-size: 18px;
+    text-decoration: underline;
+    color: black;
+    background-color: lightgreen;
+}
+.travel ul{
+    list-style: circle outside;
+}
+.travel li:hover{
+    background-color: black;
+    color: white;
+}

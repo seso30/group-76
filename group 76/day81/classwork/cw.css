@@ -1,0 +1,13 @@
+.pr{
+    width: 600px;
+    height: 600px;
+    border: 5px solid pink;
+    display: flex;
+    flex-direction: column;
+}
+.ch{
+    width: 100px;
+    height: 100px;
+    background-color: purple;
+    border: 5px yellow;
+}
